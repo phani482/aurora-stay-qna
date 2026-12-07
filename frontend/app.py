@@ -33,8 +33,8 @@ with st.sidebar:
         "k (chunks to retrieve)",
         min_value=1,
         max_value=10,
-        value=2,
-        help="Number of relevant chunks fetched from the vector store."
+        value=5,
+        help="Number of relevant chunks fetched from the vector store. 5 is recommended so table header rows are retrieved alongside their data rows."
     )
 
     temperature = st.slider(
